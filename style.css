@@ -1,0 +1,405 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+#main {
+  width: 100%;
+  background-color: black;
+}
+#page1 {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+#nav {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2vw;
+  height: 6vw;
+  width: 100%;
+  color: white;
+}
+
+#nav1 a {
+  font-size: 3vw;
+  color: #08c287;
+  font-size: 3vw;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+#nav2 a {
+  font-weight: 600;
+  text-transform: uppercase;
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+#nav3 a {
+  font-weight: 600;
+  text-transform: uppercase;
+  color: white;
+  text-decoration: none;
+}
+#nav2 {
+  display: flex;
+  gap: 2vw;
+  position: relative;
+}
+#nav3 {
+  display: flex;
+  gap: 2vw;
+}
+#main video {
+  height: 100%;
+  width: 100%;
+}
+#div {
+  position: absolute;
+  bottom: 10%;
+  padding: 2vw;
+}
+#div h3 {
+  text-transform: capitalize;
+  font-size: 2vw;
+  color: white;
+}
+#div span {
+  color: #08c287;
+}
+#page2 {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+}
+#page1 video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+#page4 {
+  height: 100vh;
+  width: 100%;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+}
+#page4 #top {
+  margin-top: 4vw;
+}
+#page4 #bottom h4 {
+  font-family: kunal;
+  display: inline-block;
+  font-size: 6vw;
+  margin-right: 1vw;
+  animation-name: kunall;
+  animation-duration: 2s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  margin-top: 4vw;
+}
+#page4 button {
+  padding: 1vw 2vw;
+  border-radius: 100px;
+  border: 1px solid #08c287;
+  color: white;
+  background-color: transparent;
+  font-size: 1.1vw;
+  font-weight: 600;
+}
+#page4 button:hover {
+  background-color: white;
+  color: #037b55;
+  border: none;
+}
+@keyframes kunall {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(calc(-100% - 14px));
+  }
+}
+#mid {
+  margin-top: 4.6vw;
+  height: 65%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#mid #left {
+  height: 100%;
+  width: 45%;
+}
+#mid #right {
+  line-height: 1.4;
+  height: 100%;
+  padding: 4vw;
+  width: 45%;
+}
+#mid #right p {
+  font-size: 1.9vw;
+  font-family: kunal;
+  margin: 3vw 0;
+  letter-spacing: 3;
+  transition: all ease 1s;
+}
+#page4 span:hover {
+  color: #4defbb;
+  font-size: 2.3vw;
+}
+
+#mid #left img {
+  height: 80%;
+  width: 80%;
+  object-fit: cover;
+  object-position: center;
+  margin-top: 2vw;
+}
+#page4 {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+}
+#page3 {
+  width: 100%;
+  position: relative;
+}
+#page5 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+#page5 #l {
+  height: 100%;
+  width: 50%;
+  padding-left: 1vw;
+}
+#page5 video {
+  height: 100%;
+  width: 100%;
+}
+#page5 #r {
+  height: 100%;
+  width: 50%;
+  padding: 3vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#page5 #r p {
+  color: white;
+  font-size: 2vw;
+  margin: 2vw 0;
+  line-height: 1.2;
+  letter-spacing: 3;
+}
+#page5 h2 {
+  color: white;
+  font-size: 3vw;
+  font-family: kunal;
+}
+#page5 button {
+  padding: 1vw 2.5vw;
+  border-radius: 100px;
+  border: 2px solid #00724f;
+  background-color: transparent;
+  color: white;
+  font-size: 1.2vw;
+}
+#page6 {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#page6 #left {
+  height: 70%;
+  width: 45%;
+}
+#page6 video {
+  height: 100%;
+}
+#page6 #right {
+  height: 70%;
+  width: 45%;
+}
+#left h2 {
+  color: white;
+}
+#page6 #right img {
+  height: 100%;
+  width: 100%;
+}
+#page7 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#page7 #left {
+  color: white;
+
+  width: 45%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2vw;
+}
+#page7 #right {
+  color: white;
+  width: 45%;
+  height: 100%;
+}
+#page7 #left h1 {
+  font-size: 3vw;
+  text-align: center;
+}
+#page7 #left p {
+  font-size: 1.5vw;
+  text-align: center;
+  margin: 2vw 0;
+}
+#page7 #left button {
+  padding: 1vw 2.7vw;
+  border: 1px solid #08c287;
+
+  text-align: center;
+
+  border-radius: 100px;
+  color: white;
+  background-color: transparent;
+}
+#page7 #left #k {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#page7 #right video {
+  width: 100%;
+}
+#page8 {
+  height: 40vh;
+  width: 100%;
+  background-color: black;
+  padding: 3vw;
+}
+#page8 p {
+  color: white;
+  text-align: center;
+  font-size: 1.7vw;
+  letter-spacing: 0.2vw;
+  text-align: center;
+  font-weight: 600;
+  transition: all ease 0.8s;
+}
+#page8 span:hover {
+  color: #4defbb;
+}
+#page9 {
+  height: 75vh;
+  width: 100%;
+  background-color: black;
+  padding: 0 6vw;
+  margin-top: 10vw;
+}
+#page9 h4 {
+  font-size: 2vw;
+}
+#page9 a {
+  text-transform: capitalize;
+  font-size: 1.4vw;
+  text-decoration: none;
+  color: white;
+  text-align: start;
+}
+.bottom h4 {
+  text-align: start;
+  text-transform: capitalize;
+  color: white;
+}
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 3vw;
+}
+#page9 div {
+  display: flex;
+  justify-content: space-evenly;
+}
+#page10 {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+}
+#page10 i {
+  color: white;
+  font-size: 3vw;
+  transition: all ease 0.4;
+}
+#page10 i:hover {
+  scale: 1.2;
+}
+#page10 div {
+  display: flex;
+  justify-content: center;
+  gap: 2vw;
+  position: relative;
+  top: 20%;
+}
+#page10 div1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  top: 30%;
+  gap: 1.5vw;
+}
+#page10 p {
+  position: relative;
+  color: white;
+  align-items: center;
+}
+#page10 div2 {
+  position: relative;
+  top: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#menu {
+  display: none;
+}
+#close {
+  display: none;
+}
+#full {
+  height: 30%;
+  width: 100%;
+  background-color: wheat;
+  position: fixed;
+  top: -100%;
+}
+#container {
+  height: 100%;
+  width: 100%;
+}
